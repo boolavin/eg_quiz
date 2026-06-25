@@ -1,6 +1,5 @@
-# phrasal_web
-English Phrasal Verbs Site
+# eg_quiz_web
+English Grammar Quiz Site
 
 [Available on Google Play:](https://play.google.com/store/apps/details?id=com.boolawin.phrasal)
 
-[Available on AppGallery:](https://appgallery.cloud.huawei.com/marketshare/app/C104126109)
