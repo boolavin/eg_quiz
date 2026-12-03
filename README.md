@@ -1,5 +1,6 @@
-# eg_quiz_web
-English Grammar Quiz Site
+# eg_quiz
+Learn English: Grammar Test — old site (GitHub Pages)
 
-[Available on Google Play:](https://play.google.com/store/apps/details?id=com.boolawin.grammar_quiz)
+- [Privacy Policy](privacy_policy.html)
 
+The apps now have one site: https://boolavin.github.io/ (policy: https://boolavin.github.io/grammar/privacy.html), built by `tool/website.py` in the hub repository (`boolawin_hub`). This page stays until Play Console and the released apps point to the new address; then it becomes a redirect.
